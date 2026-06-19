@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Craft Calc</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="mc-wrap">
+    <div style="position:relative">
+  
+      <div class="clouds-bg" aria-hidden="true">
+        <div class="pixel-cloud cloud1"></div>
+        <div class="pixel-cloud cloud2"></div>
+        <div class="pixel-sun"></div>
+      </div>
+  
+      <div class="calc">
+        <div class="label">⛏ CRAFT CALC ⛏</div>
+  
+        <div class="display" aria-live="polite">
+          <div class="scanline"></div>
+          <div class="display-expr" id="expr">&nbsp;</div>
+          <div class="display-result" id="result">0</div>
+        </div>
+  
+        <div class="keypad">
+          <button class="btn-stone" onclick="calc('AC')">AC</button>
+          <button class="btn-stone" onclick="calc('±')">±</button>
+          <button class="btn-stone" onclick="calc('%')">%</button>
+          <button class="btn-diamond" onclick="calc('÷')">÷</button>
+  
+          <button class="btn-dirt" onclick="calc('7')">7</button>
+          <button class="btn-dirt" onclick="calc('8')">8</button>
+          <button class="btn-dirt" onclick="calc('9')">9</button>
+          <button class="btn-diamond" onclick="calc('×')">×</button>
+  
+          <button class="btn-dirt" onclick="calc('4')">4</button>
+          <button class="btn-dirt" onclick="calc('5')">5</button>
+          <button class="btn-dirt" onclick="calc('6')">6</button>
+          <button class="btn-diamond" onclick="calc('−')">−</button>
+  
+          <button class="btn-dirt" onclick="calc('1')">1</button>
+          <button class="btn-dirt" onclick="calc('2')">2</button>
+          <button class="btn-dirt" onclick="calc('3')">3</button>
+          <button class="btn-diamond" onclick="calc('+')">+</button>
+  
+          <button class="btn-stone" onclick="calc('.')">.</button>
+          <button class="btn-dirt zero" onclick="calc('0')">0</button>
+          <button class="btn-grass" onclick="calc('=')">=</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
